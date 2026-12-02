@@ -3,7 +3,7 @@ I am an android developer since 2018.
 More about me [here](https://epicarchitect.github.io).
 
 ### My apps
-- [Epic to-do list](https://github.com/epicarchitect/epictodolist) [[googleplay](https://play.google.com/store/apps/details?id=kolmachikhin.alexander.epicto_dolist)] [[rustore](https://www.rustore.ru/catalog/app/kolmachikhin.alexander.epicto_dolist)]
+- [Epic to-do list](https://github.com/epicarchitect/epictodolist) [[googleplay](https://clck.ru/3XPcu4)] [[rustore](https://clck.ru/3XPcyN)]
 - [Break Bad Habits](https://github.com/epicarchitect/breakbadhabits) [[googleplay](https://clck.ru/3XPZpU)] [[rustore](https://clck.ru/3XPYyR)]
 
 ### My libs
